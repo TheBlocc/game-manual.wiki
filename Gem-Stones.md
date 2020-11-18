@@ -25,4 +25,4 @@ Their are 3 types of Gem Stones **| Cosmic | Fire | Air |** , Essentially they a
 ***
 Lastly, gem stones also have rarities. **Lesser Gem Stones**, holds 1 stat and is dropped by _Lustrous Zombies [Tier I]_. **Common Gem Stones**, holds 2 better stats and is dropped by _Lustrous Zombies [Tier II]_.
 
-gem stones can be deconstructed to give their respective gem dust.
+gem stones can be [deconstructed](https://github.com/TheBlocc/game-manual/wiki/Deconstructing) to give their respective gem dust.
