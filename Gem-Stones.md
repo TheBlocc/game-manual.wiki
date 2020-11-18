@@ -16,7 +16,7 @@ Their are 3 types of Gem Stones **| Cosmic | Fire | Air |** , Essentially they a
 
  🔪 Gem _(stats for sword)_ 
 
-> Weapon Damage, Crit Strike Chance, Crit Strike Power, PvE Damage, PvP Damage
+> Weapon Damage, Crit Strike Chance, Crit Strike Power, PvE Damage, PvP Damage, Dodge/Parry Rating
 
  👙 Gem _(stats for armor)_ 
 
