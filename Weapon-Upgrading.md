@@ -16,4 +16,4 @@
 >!
          
                                         
-* _Valuable weapons/gear can have rare soul-bounding items applied to them in order to save them after death._ 💀
+* _Valuable weapons/gear can have rare [soul-binding](https://github.com/TheBlocc/game-manual/wiki/Soul-Binders) items applied to them in order to save them after death._ 💀
