@@ -13,11 +13,11 @@ As you progress you will slowly be introduced to the new items and learn which o
 
 ***
 
- **ⓘ** _Reign Of Vitality (sword)_
+![](https://i.giphy.com/media/lYM5SYQJfeZs3KjmGs/giphy.webp) **ⓘ** _Reign Of Vitality (sword)_
 
 ***
 
- **ⓘ** _Crystaline Set (armor)_
+![](https://i.giphy.com/media/B0D4VvrthxDyE3ZO7d/giphy.webp) **ⓘ** _Crystaline Set (armor)_
 
 ***
 
@@ -25,11 +25,11 @@ As you progress you will slowly be introduced to the new items and learn which o
 
 ***
 
- **ⓘ** _Horibos Candy (consumable)_
+![](https://i.giphy.com/media/WSrhJb4GqhwHE9dr5L/giphy.webp) **ⓘ** _Horibos Candy (consumable)_
 
 ***
 
- **ⓘ** _Wyvern Soul (tome)_
+![](https://i.giphy.com/media/JL331CyUcSEJztnaSP/giphy.webp) **ⓘ** _Wyvern Soul (tome)_
 
 ***
 
