@@ -3,7 +3,7 @@
 
 **Masks are head (armor) pieces that give buffs when equipped, preferably worn with an advanced gear set.**
 
-![](https://i.imgur.com/Gy2Ia2X.png) ⇴_ use /masks ingame._
+![](https://i.imgur.com/Gy2Ia2X.png) ⇴ _use /masks ingame_.
 
 * The process of obtaining a mask is long and challenging, you also require to have a grinder specific to the mask you want to craft.
 * this is because masks use `Smoked Heads` to craft, one smoked head is many stacked mob heads.
