@@ -18,4 +18,6 @@
 
 **After you** have gathered the materials to craft whichever mask you prefer, go over to the Mask Forge at /warp forge and craft yourself a sweet mask!
 
-**You can upgrade masks to make them even better**. Some masks have 5 levels while others have 3. Masks are upgraded at the Mask Compost and also use Smoked Heads. A mask is an item you get and upgrade over a period of time, depending on your grinder/farms efficiency.  
+**You can upgrade masks to make them even better**. Some masks have 5 levels while others have 3. Masks are upgraded at the Mask Compost and also use Smoked Heads. Upgrade success chance is **80%**. A mask is an item you get and upgrade over a period of time, depending on your grinder/farms efficiency.  
+
+***
