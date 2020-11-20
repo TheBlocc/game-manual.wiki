@@ -13,4 +13,23 @@ As you progress you will slowly be introduced to the new items and learn which o
 
 ***
 
+ **ⓘ** _Reign Of Vitality (sword)_
+
+***
+
+ **ⓘ** _Crystaline Set (armor)_
+
+***
+
+ **ⓘ** _Sushi Roll (consumable)_
+
+***
+
+ **ⓘ** _Horibos Candy (consumable)_
+
+***
+
+ **ⓘ** _Wyvern Soul (tome)_
+
+***
 
