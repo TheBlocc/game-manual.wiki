@@ -22,4 +22,4 @@ _both soulbinders and soulcrushers are consumed per use._
 _higher soulbound level also means that the binding chance is most likely going to be a higher number_
 ***
 ![](https://i.imgur.com/pfIqOLU.gif)
-_[source](https://git.lumine.io/mythiccraft/mmoitems/-/wikis/Soulbound)_
+_[source, not from server](https://git.lumine.io/mythiccraft/mmoitems/-/wikis/Soulbound)_
