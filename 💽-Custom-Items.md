@@ -21,7 +21,7 @@ As you progress you will slowly be introduced to the new items and learn which o
 
 ***
 
- **ⓘ** _Sushi Roll (consumable)_
+![](https://i.giphy.com/media/kvdUaLdeQjfOmYqEmu/giphy.webp) **ⓘ** _Sushi Roll (consumable)_
 
 ***
 
