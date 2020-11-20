@@ -9,5 +9,8 @@ As you progress you will slowly be introduced to the new items and learn which o
 
 ***
 
-![](https://im7.ezgif.com/tmp/ezgif-7-f5280c389a85.gif)
+![](https://media.giphy.com/media/ioREUy11yfcvH1T0Hp/giphy.gif) **ⓘ** _Swamp Bomb (tome)_
+
+***
+
 
