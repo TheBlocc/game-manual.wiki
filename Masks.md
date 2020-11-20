@@ -5,7 +5,7 @@
 
 ![](https://i.imgur.com/Gy2Ia2X.png) ⇴ _use /masks ingame_.
 
-* The process of obtaining a mask is long and challenging, you also require to have a grinder specific to the mask you want to craft.
+* The process of obtaining a mask might be long, you are advised to have a grinder specific to the mask you want to craft.
 * this is because masks use `Smoked Heads` to craft, one smoked head is many stacked mob heads.
 * Everything required to create masks is available at **/warp forge**.
 
