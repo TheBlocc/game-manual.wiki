@@ -1,5 +1,7 @@
 ### about all the random recipes 
 
+_the world might be abnormal but you can progress and easily live with your own style of play, playing your type of way._
+
 We feature many new items of all types and have a large growing number of custom items. **Every item implemented into the game depends on the other items in order for it to be useful**, meaning that all items were designed to be how they are for a reason, to fit styles of play and to flow with the game, also to help the players out. 
 
 As you progress you will slowly be introduced to the new items and learn which ones suit you, and which dont. I wont say much more, its better if you find things out for yourself. **Here are just a few items you can craft and use, just a simple showcase**:
